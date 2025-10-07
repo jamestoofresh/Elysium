@@ -1,0 +1,78 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elysium — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #ffc100;
+      --midnight: #07075e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Baloo', cursive;
+    }
+
+    body {
+      background: var(--midnight);
+      color: var(--gold);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 4rem;
+      letter-spacing: 3px;
+      text-shadow: 0 0 10px var(--gold);
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 1.4rem;
+      opacity: 0.9;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 14px 30px;
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      background: transparent;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: var(--gold);
+      color: var(--midnight);
+      box-shadow: 0 0 20px var(--gold);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 1rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Elysium</h1>
+  <p>The ultimate hub for games, built for players who never settle.</p>
+  <button class="btn" onclick="location.href='games.html'">Enter the Arena</button>
+
+  <footer>© 2025 Elysium — All Rights Reserved</footer>
+</body>
+</html>
